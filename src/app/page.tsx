@@ -4,9 +4,8 @@ import {
   products,
   services,
   testimonials,
-  formatPrice,
   getWhatsAppLink,
-  WA_NUMBER,
+  getCustomWAMessage,
 } from "@/lib/data";
 
 const ArrowIcon = () => (
@@ -37,7 +36,7 @@ export default function HomePage() {
             </p>
             <div className="hero-actions">
               <Link
-                href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo, saya butuh bantuan untuk memilih template video yang tepat untuk konten saya!")}`}
+                href={getWhatsAppLink(getCustomWAMessage("Template / Jasa Video"))}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary"
@@ -191,7 +190,7 @@ export default function HomePage() {
           <h2>Kurang Yakin?</h2>
           <p>Ceritain kebutuhan kontenmu, kami bantu pilihkan template atau jasa yang paling cocok.</p>
           <Link
-            href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo, saya butuh bantuan memilih template/jasa video yang tepat untuk konten saya!")}`}
+            href={getWhatsAppLink(getCustomWAMessage("Template / Jasa Video"))}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-outline"

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { WA_NUMBER } from "@/lib/data";
+import { getWhatsAppLink, getCustomWAMessage } from "@/lib/data";
 
 export default function Footer() {
   return (
@@ -36,7 +36,7 @@ export default function Footer() {
           <div className="footer-col">
             <h4>Kontak</h4>
             <Link
-              href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo Video Template Studio!")}`}
+              href={getWhatsAppLink(getCustomWAMessage("Template / Jasa Video"))}
               target="_blank"
               rel="noopener noreferrer"
             >

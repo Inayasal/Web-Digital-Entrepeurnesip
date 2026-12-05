@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { services, WA_NUMBER, getWhatsAppLink } from "@/lib/data";
+import { services, getWhatsAppLink, getCustomWAMessage } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Layanan Jasa Edit Video Digital | Video Template Studio",
@@ -58,7 +58,7 @@ const extraPackages = [
       "Dedicated editor via WhatsApp VIP",
     ],
     featured: false,
-    waMessage: "Halo, saya tertarik dengan *Paket Bundling Creator Bulanan*. Bisa jelaskan detail dan diskonnya?",
+    waMessage: getCustomWAMessage("Paket Bundling Creator Bulanan"),
   },
 ];
 
@@ -233,7 +233,7 @@ export default function ServicesPage() {
           </div>
           <div className="bottom-cta-actions">
             <Link
-              href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo admin Video Template Studio, saya mau konsultasi video yang cocok untuk kebutuhan saya.")}`}
+              href={getWhatsAppLink(getCustomWAMessage("Jasa Edit Video"))}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary"

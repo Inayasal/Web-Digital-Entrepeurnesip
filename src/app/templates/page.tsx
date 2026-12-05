@@ -4,7 +4,7 @@ import { useState, useMemo, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import ProductCard from "@/components/ProductCard";
-import { products, categories, WA_NUMBER } from "@/lib/data";
+import { products, categories, getWhatsAppLink, getCustomWAMessage } from "@/lib/data";
 
 function TemplatesCatalog() {
   const searchParams = useSearchParams();
@@ -184,7 +184,7 @@ function TemplatesCatalog() {
           </div>
           <div className="bottom-cta-actions">
             <Link
-              href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo Video Template Studio, saya mau request custom video template!")}`}
+              href={getWhatsAppLink(getCustomWAMessage("Video Template"))}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary"

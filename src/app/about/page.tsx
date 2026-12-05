@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { testimonials, WA_NUMBER } from "@/lib/data";
+import { testimonials, getWhatsAppLink, getCustomWAMessage } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Tentang Kami | Video Template Studio",
@@ -127,7 +127,7 @@ export default function AboutPage() {
                 Lihat Katalog Template
               </Link>
               <Link
-                href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo admin Video Template Studio!")}`}
+                href={getWhatsAppLink(getCustomWAMessage("Template / Jasa Video"))}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-outline"

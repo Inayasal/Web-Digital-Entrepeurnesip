@@ -68,7 +68,7 @@ copy .env.example .env.local
 ```
 Sesuaikan nomor WhatsApp Anda pada baris:
 ```env
-NEXT_PUBLIC_WA_NUMBER=628123456789
+NEXT_PUBLIC_WA_NUMBER=6289697585132
 ```
 *(Gunakan format internasional tanpa tanda + atau awalan 0, contoh: 6281234567890)*
 

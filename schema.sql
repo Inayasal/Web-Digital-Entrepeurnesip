@@ -189,7 +189,7 @@ INSERT INTO services (id, title, label, price, description, features, featured, 
   'Buat video opening/outro yang unik dan profesional sesuai brand kamu. Kami desain dari nol dengan animasi premium.',
   '["Desain custom sesuai brand identity", "Animasi motion graphics premium", "Resolusi hingga 4K", "File sumber (project file) included", "Revisi hingga 3x via WhatsApp"]'::jsonb,
   true,
-  'Halo, saya tertarik dengan *Jasa Edit Video Opening* custom. Bisa diskusi lebih lanjut?'
+  E'Halo Video Template Studio! 👋\nSaya mau pesan *Jasa Edit Video Opening* custom.\n- Nama : \n- Tema/warna yang diinginkan: \n- Durasi: \n- Deadline: \nBisa diskusi lebih lanjut? Terima kasih!'
 ),
 (
   's2',
@@ -199,7 +199,7 @@ INSERT INTO services (id, title, label, price, description, features, featured, 
   'Kami buatin konten jedag jedug yang viral sesuai tren terbaru. Tinggal kasih foto/video, kami yang edit!',
   '["Beat sync presisi tinggi", "Efek transisi trending", "Resolusi HD optimized for socmed", "Delivery 1-2 hari kerja", "Revisi & konsultasi via WhatsApp"]'::jsonb,
   false,
-  'Halo, saya mau order *Jasa Edit Jedag Jedug*. Bisa bantu saya?'
+  E'Halo Video Template Studio! 👋\nSaya mau pesan *Jasa Edit Jedag Jedug* custom.\n- Nama : \n- Tema/warna yang diinginkan: \n- Durasi: \n- Deadline: \nBisa diskusi lebih lanjut? Terima kasih!'
 ),
 (
   's3',
@@ -209,6 +209,6 @@ INSERT INTO services (id, title, label, price, description, features, featured, 
   'Video profesional untuk acara kampus, PKKMB, seminar, atau event perusahaan. Dari konsep hingga finishing.',
   '["Konsep & storyboard", "Animasi teks & transisi profesional", "Slot logo & branding custom", "Background music licensed", "Pendampingan hingga tuntas"]'::jsonb,
   false,
-  'Halo, saya butuh *Jasa Video Event/PKKMB*. Bisa diskusi kebutuhannya?'
+  E'Halo Video Template Studio! 👋\nSaya mau pesan *Jasa Video Event & PKKMB* custom.\n- Nama : \n- Tema/warna yang diinginkan: \n- Durasi: \n- Deadline: \nBisa diskusi lebih lanjut? Terima kasih!'
 )
 ON CONFLICT (id) DO NOTHING;

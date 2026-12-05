@@ -7,7 +7,7 @@ import {
   formatPrice,
   getWhatsAppLink,
   getProductWAMessage,
-  WA_NUMBER,
+  getCustomWAMessage,
 } from "@/lib/data";
 
 interface TemplatePageProps {
@@ -183,7 +183,7 @@ export default async function TemplateDetailPage({ params }: TemplatePageProps) 
               </Link>
 
               <Link
-                href={getWhatsAppLink(`Halo, saya mau tanya-tanya dulu soal template *${product.title}*.`)}
+                href={getWhatsAppLink(getCustomWAMessage(`Template ${product.title}`))}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-outline"

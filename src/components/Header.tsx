@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { WA_NUMBER } from "@/lib/data";
+import { getWhatsAppLink, getCustomWAMessage } from "@/lib/data";
 
 const navItems = [
   { label: "Home", href: "/" },
@@ -33,7 +33,7 @@ export default function Header() {
           </nav>
 
           <Link
-            href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo Video Template Studio, saya tertarik dengan layanan kalian!")}`}
+            href={getWhatsAppLink(getCustomWAMessage("Template / Jasa Video"))}
             target="_blank"
             rel="noopener noreferrer"
             className="header-cta"
@@ -67,7 +67,7 @@ export default function Header() {
           </Link>
         ))}
         <Link
-          href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo Video Template Studio!")}`}
+          href={getWhatsAppLink(getCustomWAMessage("Template / Jasa Video"))}
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => setMobileOpen(false)}

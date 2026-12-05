@@ -32,7 +32,25 @@ export interface Testimonial {
   text: string;
 }
 
-export const WA_NUMBER = "628123456789";
+export const WA_NUMBER = process.env.NEXT_PUBLIC_WA_NUMBER || "6289697585132";
+
+export function getCustomWAMessage(
+  itemName: string,
+  options?: { isCustom?: boolean; price?: string }
+): string {
+  const isCustom = options?.isCustom ?? true;
+  const customSuffix = isCustom ? " custom" : "";
+  const priceSuffix = options?.price ? ` (${options.price})` : "";
+  return [
+    "Halo Video Template Studio! 👋",
+    `Saya mau pesan *${itemName}*${customSuffix}${priceSuffix}.`,
+    "- Nama : ",
+    "- Tema/warna yang diinginkan: ",
+    "- Durasi: ",
+    "- Deadline: ",
+    "Bisa diskusi lebih lanjut? Terima kasih!",
+  ].join("\n");
+}
 
 export const categories = [
   { label: "Semua", slug: "all" },
@@ -213,7 +231,7 @@ export const services: ServiceItem[] = [
       "Revisi hingga 3x via WhatsApp",
     ],
     featured: true,
-    waMessage: "Halo, saya tertarik dengan *Jasa Edit Video Opening* custom. Bisa diskusi lebih lanjut?",
+    waMessage: getCustomWAMessage("Jasa Edit Video Opening"),
   },
   {
     id: "s2",
@@ -228,7 +246,7 @@ export const services: ServiceItem[] = [
       "Delivery 1-2 hari kerja",
       "Revisi & konsultasi via WhatsApp",
     ],
-    waMessage: "Halo, saya mau order *Jasa Edit Jedag Jedug*. Bisa bantu saya?",
+    waMessage: getCustomWAMessage("Jasa Edit Jedag Jedug"),
   },
   {
     id: "s3",
@@ -243,7 +261,7 @@ export const services: ServiceItem[] = [
       "Background music licensed",
       "Pendampingan hingga tuntas",
     ],
-    waMessage: "Halo, saya butuh *Jasa Video Event/PKKMB*. Bisa diskusi kebutuhannya?",
+    waMessage: getCustomWAMessage("Jasa Video Event & PKKMB"),
   },
 ];
 
@@ -277,5 +295,8 @@ export function getWhatsAppLink(message: string): string {
 }
 
 export function getProductWAMessage(product: Product): string {
-  return `Halo, saya tertarik dengan template *${product.title}* (${formatPrice(product.price)}). Bagaimana cara ordernya?`;
+  return getCustomWAMessage(product.title, {
+    isCustom: false,
+    price: formatPrice(product.price),
+  });
 }

@@ -1,10 +1,10 @@
-import { WA_NUMBER } from "@/lib/data";
+import { getWhatsAppLink, getCustomWAMessage } from "@/lib/data";
 import Link from "next/link";
 
 export default function WhatsAppFloat() {
   return (
     <Link
-      href={`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo, saya mau tanya soal template video di Video Template Studio")}`}
+      href={getWhatsAppLink(getCustomWAMessage("Template / Jasa Video"))}
       target="_blank"
       rel="noopener noreferrer"
       className="wa-float"
