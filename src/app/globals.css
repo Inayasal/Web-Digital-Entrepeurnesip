@@ -1579,6 +1579,11 @@ button {
   margin-top: 20px;
 }
 
+.detail-gallery {
+  position: sticky;
+  top: 96px;
+}
+
 @media (max-width: 900px) {
   .detail-layout {
     grid-template-columns: 1fr;
@@ -1589,11 +1594,6 @@ button {
     position: static;
     top: auto;
   }
-}
-
-.detail-gallery {
-  position: sticky;
-  top: 96px;
 }
 
 .detail-main-img-box {
