@@ -1584,6 +1584,11 @@ button {
     grid-template-columns: 1fr;
     gap: 32px;
   }
+
+  .detail-gallery {
+    position: static;
+    top: auto;
+  }
 }
 
 .detail-gallery {
